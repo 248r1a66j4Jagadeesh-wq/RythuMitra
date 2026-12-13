@@ -1,0 +1,85 @@
+
+/* Basic browser reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Overall webpage */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F0FDF4;
+    color: #14532D;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #14532D;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* Main content */
+
+main {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Welcome section */
+
+.welcome-section {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+
+.welcome-section h2 {
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+
+.welcome-section p {
+    margin-bottom: 20px;
+}
+
+/* Button */
+
+button {
+    background-color: #16A34A;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #15803D;
+}
+
+/* Footer */
+
+footer {
+    background-color: #14532D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
